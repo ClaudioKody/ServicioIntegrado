@@ -25,7 +25,10 @@ for (const route of publicRoutes) {
         .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${route.title}$2`)
         .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${route.description}$2`)
     : template;
-  const rendered = routeTemplate.replace('<div id="root"></div>', `<div id="root">${render()}</div>`);
+  const withPreload = route.path === "/"
+    ? routeTemplate.replace("</head>", '  <link rel="preload" as="image" href="/assets/metal-hero.jpg" fetchpriority="high" />\n  </head>')
+    : routeTemplate;
+  const rendered = withPreload.replace('<div id="root"></div>', `<div id="root">${render()}</div>`);
   const target = route.path === "/" ? templatePath : path.join(root, "dist/public", route.path, "index.html");
   await fs.mkdir(path.dirname(target), { recursive: true });
   await fs.writeFile(target, rendered, "utf8");
