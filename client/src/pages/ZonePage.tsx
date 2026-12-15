@@ -8,7 +8,6 @@ import { zoneBySlug, zonePages, type ZonePageData } from "../lib/zone-content";
 const origin = "https://serviciointegrado.com.ar";
 const phone = "5492615384243";
 const displayPhone = "+54 9 261 538 4243";
-const departmentNames = zonePages.map((zone) => zone.name);
 
 function metadata(zone: ZonePageData) {
   return { title: zone.title, description: `${zone.intro} Consultá a Servicio Integrado y coordiná previamente tu trabajo.` };
@@ -33,17 +32,6 @@ function updateBrowserMetadata(zone: ZonePageData) {
 function zoneJsonLd(zone: ZonePageData) {
   const { description } = metadata(zone);
   return [
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": `${origin}/#business`,
-      name: "Servicio Integrado",
-      description: "Mecanizado, soldadura, estructuras y mantenimiento para industrias y talleres de Mendoza.",
-      url: origin,
-      telephone: displayPhone,
-      areaServed: departmentNames.map((name) => ({ "@type": "AdministrativeArea", name })),
-      openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "08:00", closes: "17:30" }],
-    },
     { "@context": "https://schema.org", "@type": "WebPage", name: zone.title, description, url: `${origin}/zonas/${zone.slug}` },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: zone.faqs.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [

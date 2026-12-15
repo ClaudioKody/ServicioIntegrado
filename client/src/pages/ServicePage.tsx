@@ -40,17 +40,6 @@ function serviceJsonLd(service: ServicePageData) {
   return [
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": `${origin}/#business`,
-      name: "Servicio Integrado",
-      description: "Mecanizado, soldadura, estructuras y mantenimiento para industrias y talleres de Mendoza.",
-      url: origin,
-      telephone: displayPhone,
-      areaServed: zoneNames.map((name) => ({ "@type": "AdministrativeArea", name })),
-      openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "08:00", closes: "17:30" }],
-    },
-    {
-      "@context": "https://schema.org",
       "@type": "Service",
       name: service.name,
       description: service.shortDescription,

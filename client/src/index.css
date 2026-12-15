@@ -253,8 +253,8 @@ footer p { margin: 0 auto 0 0; color: rgba(255,255,255,.54); font-size: 10px; li
 .nav-wrap .nav-links a, .nav-wrap .brand { color: #f4f4f2; }
 .brand-logo { width: 112px; height: 72px; object-fit: contain; mix-blend-mode: screen; }
 .service-extra { display: flex; flex-wrap: wrap; gap: 10px; padding: 26px 0 0; }
-.service-extra span { border: 1px solid rgba(255,121,0,.38); color: rgba(255,255,255,.8); padding: 9px 12px; font: 700 10px "Manrope", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
-@media (max-width: 767px) { .brand-logo { width: 96px; height: 62px; } .service-extra { gap: 7px; } .service-extra span { font-size: 9px; padding: 8px 9px; } }
+.service-extra span, .service-extra a { border: 1px solid rgba(255,121,0,.38); color: rgba(255,255,255,.8); padding: 9px 12px; font: 700 10px "Manrope", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 767px) { .brand-logo { width: 96px; height: 62px; } .service-extra { gap: 7px; } .service-extra span, .service-extra a { font-size: 9px; padding: 8px 9px; } }
 
 .nav-wrap .nav-links a:not(.nav-cta) { color: rgba(255,255,255,.78); }
 .nav-wrap .nav-links a:not(.nav-cta):hover { color: #ff7900; }
@@ -388,6 +388,8 @@ footer p { margin: 0 auto 0 0; color: rgba(255,255,255,.54); font-size: 10px; li
 }
 
 /* Discreet internal navigation approved for the homepage */
+.service-extra a { text-decoration: none; transition: border-color .2s, color .2s; }
+.service-extra a:hover { color: #fff; border-color: #ff7900; }
 .service-directory-link, .footer-services-link { display: inline-flex; align-items: center; gap: 7px; color: var(--yellow); text-decoration: none; font: 800 11px "Manrope", sans-serif; letter-spacing: .04em; }
 .service-directory-link { margin-top: 24px; }
 .service-directory-link:hover, .footer-services-link:hover { color: #fff; }
