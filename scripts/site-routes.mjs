@@ -1,16 +1,16 @@
 export const siteOrigin = "https://serviciointegrado.com.ar";
 
 const services = [
-  ["mantenimiento-industrial", "Mantenimiento industrial en Mendoza | Servicio Integrado", "Mantenimiento preventivo y correctivo para equipos e instalaciones de industrias y talleres de Mendoza."],
-  ["mecanizado-cnc-y-convencional", "Mecanizado en Mendoza | Servicio Integrado", "Piezas, ejes, bujes y componentes a medida según plano, muestra o medidas tomadas."],
-  ["soldadura-y-estructuras", "Soldadura y estructuras en Mendoza | Servicio Integrado", "Soldadura MIG, TIG y fabricación de estructuras en acero inoxidable y acero al carbono."],
+  ["mantenimiento-industrial", "Empresa de mantenimiento industrial en Mendoza | Servicio Integrado", "Mantenimiento industrial preventivo y correctivo de equipos e instalaciones en Mendoza: reductores, bombas, motores y válvulas. Consultá por WhatsApp."],
+  ["mecanizado-cnc-y-convencional", "Mecanizado en Mendoza: piezas y ejes a medida | Servicio Integrado", "Mecanizado CNC y convencional en Mendoza: piezas, ejes, bujes y componentes a medida según plano, muestra o medidas tomadas. Consultá por WhatsApp."],
+  ["soldadura-y-estructuras", "Soldadura MIG, TIG y estructuras en Mendoza | Servicio Integrado", "Soldadura MIG y TIG y fabricación de estructuras en acero inoxidable y acero al carbono en Mendoza: bases, bastidores y uniones. Consultá por WhatsApp."],
   ["cinta-de-transporte", "Cinta de transporte en Mendoza | Servicio Integrado", "Fabricación, reparación y revisión de componentes vinculados con cintas de transporte."],
-  ["mesa-vibrante", "Mesa vibrante en Mendoza | Servicio Integrado", "Revisión y fabricación de componentes para mesas vibratorias según el trabajo requerido."],
+  ["mesa-vibrante", "Mesas vibrantes industriales a medida en Mendoza | Servicio Integrado", "Fabricación, revisión y reparación de componentes de mesas vibrantes industriales en Mendoza. Enviá fotos y medidas por WhatsApp."],
   ["volcadores-hidraulicos", "Volcadores hidráulicos en Mendoza | Servicio Integrado", "Mantenimiento y fabricación de componentes para volcadores hidráulicos según medidas y uso."],
   ["salas-de-bomba", "Salas de bomba en Mendoza | Servicio Integrado", "Mantenimiento, estructuras y componentes para salas de bomba de industrias y talleres."],
   ["instalacion-de-equipos-de-frio", "Equipos de frío en Mendoza | Servicio Integrado", "Trabajos de instalación y adecuación de equipos de frío dentro de procesos industriales."],
   ["neumatica", "Neumática en Mendoza | Servicio Integrado", "Mantenimiento y trabajos vinculados con soluciones neumáticas para industrias y talleres."],
-  ["hidraulica", "Hidráulica en Mendoza | Servicio Integrado", "Mantenimiento y fabricación de componentes vinculados con instalaciones hidráulicas."],
+  ["hidraulica", "Hidráulica en Mendoza: mantenimiento y fabricación | Servicio Integrado", "Mantenimiento y fabricación de componentes para instalaciones hidráulicas en Mendoza: conexiones, volcadores y salas de bomba. Consultá por WhatsApp."],
   ["tableros-electricos-y-control", "Tableros eléctricos y control en Mendoza | Servicio Integrado", "Tableros de distribución, gabinetes eléctricos y tableros de control documentados en trabajos del taller."],
 ];
 
